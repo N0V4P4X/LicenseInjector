@@ -1,0 +1,16 @@
+[package]
+name = "license-injector"
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-or-later"
+description = "Inject GPLv3 license headers into source files"
+publish = false
+
+[[bin]]
+name = "add-gplv3-headers"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1.0.104"
+clap = { version = "4.6.7", features = ["derive"] }
+serde_json = { version = "1.0.154", features = ["preserve_order"] }

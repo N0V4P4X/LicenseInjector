@@ -1,0 +1,1 @@
+Placeholder LICENSE.txt for fixtures: present, so the tool never fetches it.

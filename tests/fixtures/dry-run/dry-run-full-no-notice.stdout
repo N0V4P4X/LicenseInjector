@@ -1,0 +1,35 @@
+=== GPLv3 Header Injector ===
+  [DRY RUN — no files will be written]
+
+  Header mode        : full boilerplate
+  Interactive notice : no
+
+Copyright holder name  : Program / project name : Project root directory [.] : 
+Scanning '<ROOT>'...
+
+  [=] LICENSE.txt already present.
+
+  [+]   ./already.py
+  [+]   ./empty.py
+  [+]   ./header.h
+  [+]   ./lib.cpp
+  [+]   ./crlf.c
+  [+]   ./lower.html
+  [+]   ./page.html
+  [+]   ./style.css
+  [+]   ./view.tsx
+  [+]   ./module.ts
+  [+]   ./app.js
+  [+]   ./unmarked_old.sh
+  [+]   ./.dotted.py
+  [+]   ./UPPER.PY
+  [+]   ./tool.bash
+  [+]   ./script.sh
+  [+]   ./old_header.py
+  [+]   ./plain.py
+  [+]   ./enc.py
+  [+]   ./hello.py
+  [+]   ./nested/deeper/mod.py
+
+Done — 21 file(s) updated (0 with interactive notice).
+  [DRY RUN — no files were written]

@@ -1,5 +1,11 @@
 # LicenseInjector
 
+
+> **2026-11-12:** the command-line tool is now Rust (`src/`, `cargo run --release --`), checked
+> byte for byte against the Python on the fixtures in `tests/`. The Python files stay only for
+> the Tk GUI, and **both are broken as committed**: `add_gplv3_headers.py` uses `_HDR_START`,
+> `_HDR_END`, `_NTC_START`, `_NTC_END` without defining them, so any run stops at the first file.
+> Whether the GUI is ported (on `iced`) or dropped is Nova's call.
 A command-line tool and GUI for injecting, updating, and managing GNU GPLv3
 license headers across a source tree. Handles multiple languages, respects
 shebangs and doctypes, and generates interactive `show w` / `show c` startup
@@ -66,8 +72,13 @@ sudo apt install python3-tk
 ### Command line
 
 ```bash
-python3 add_gplv3_headers.py [--full] [--no-interactive] [--dry-run]
+cargo run --release -- [--full] [--no-interactive] [--dry-run]
+# or install once, then run `add-gplv3-headers` directly:
+cargo install --path .
 ```
+
+The CLI is the Rust binary `add-gplv3-headers`. The GUI still loads the Python
+module `add_gplv3_headers.py`, so keep that file alongside it.
 
 | Flag               | Effect                                                       |
 |--------------------|--------------------------------------------------------------|
@@ -148,8 +159,8 @@ For CLI file types, two functions are appended at the end of the file:
 
 ## Configuration
 
-`.gplv3_injector_config.json` is written next to the script and stores the
-last-used copyright holder name. You can edit it directly:
+`.gplv3_injector_config.json` is written next to the binary (or the script, for
+the GUI) and stores the last-used copyright holder name. You can edit it directly:
 
 ```json
 {

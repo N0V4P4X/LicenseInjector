@@ -1,0 +1,35 @@
+=== GPLv3 Header Injector ===
+  [DRY RUN — no files will be written]
+
+  Header mode        : SPDX identifier
+  Interactive notice : yes (show w / show c)
+
+Copyright holder name  : Program / project name : Project root directory [.] : 
+Scanning '<ROOT>'...
+
+  [~] LICENSE.txt not found — would fetch from https://www.gnu.org/licenses/gpl-3.0.txt.
+
+  [+][n] ./already.py
+  [+][n] ./empty.py
+  [+]   ./header.h
+  [+]   ./lib.cpp
+  [+]   ./crlf.c
+  [+]   ./lower.html
+  [+]   ./page.html
+  [+]   ./style.css
+  [+][n] ./view.tsx
+  [+][n] ./module.ts
+  [+][n] ./app.js
+  [+][n] ./unmarked_old.sh
+  [+][n] ./.dotted.py
+  [+][n] ./UPPER.PY
+  [+][n] ./tool.bash
+  [+][n] ./script.sh
+  [+][n] ./old_header.py
+  [+][n] ./plain.py
+  [+][n] ./enc.py
+  [+][n] ./hello.py
+  [+][n] ./nested/deeper/mod.py
+
+Done — 21 file(s) updated (15 with interactive notice).
+  [DRY RUN — no files were written]
