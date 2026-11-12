@@ -6,6 +6,7 @@
 > the Tk GUI, and **both are broken as committed**: `add_gplv3_headers.py` uses `_HDR_START`,
 > `_HDR_END`, `_NTC_START`, `_NTC_END` without defining them, so any run stops at the first file.
 > Whether the GUI is ported (on `iced`) or dropped is Nova's call.
+
 A command-line tool and GUI for injecting, updating, and managing GNU GPLv3
 license headers across a source tree. Handles multiple languages, respects
 shebangs and doctypes, and generates interactive `show w` / `show c` startup
